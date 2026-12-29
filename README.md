@@ -1,52 +1,51 @@
 # Hi there, I'm [BEN ALI DZ] 👋 
-
-### 🎓 Master’s in Artificial Intelligence & Data Science
-**Bridging the gap between Deep Learning research, Enterprise ERP Systems, and Commercial Software.**
-
-I specialize in building high-performance AI models—specifically **Transformers** for time-series forecasting—alongside developing robust **Odoo Enterprise solutions** and secure desktop applications using **Python, PySide6, and Odoo**.
-
----
-
-## 🚀 What I Do
-- **AI & Data Engineering:** Designing & training Transformer architectures and time-series forecasting models from scratch.
-- **Enterprise & ERP Solutions:** Developing custom Odoo modules, workflow automations, and seamless business integrations.
-- **Secure Software Architecture:** Crafting intuitive desktop GUI applications (PySide6/PyQt5) with encrypted local databases (SQLCipher) for enterprise-grade privacy.
-- **Knowledge Sharing:** Teaching advanced AI and development concepts to help developers and businesses scale.
-
----
-
-## 🛠️ Tech Stack
-- **AI/ML:** PyTorch, TensorFlow, Transformers, Self-Attention Mechanisms.
-- **ERP & Web:** Odoo (17, 18, 19), Custom Modules, OWL, PostgreSQL.
-- **Software:** PySide6, PyQt5, SQLCipher, SQLite, C#.
-- **Data & Tools:** Big Data Archiving, NumPy, Pandas, Git, GitHub, PyInstaller.
-
----
-
-## 📈 Featured Projects
-
-### 📊 1. AI-Powered Demand & Price Forecasting System 
-An end-to-end commercial desktop application for e-commerce enterprises to archive sales data and predict inventory demand using **Transformer models**.
-- **Key Features:** SQLCipher encryption, custom PySide6 dashboard, and offline-first capabilities.
-- 📺 *Watch the walkthrough on my YouTube channel (Link below).*
-
-### ⚡ 2. Odoo Enterprise Custom Modules & Logistics 
-Production-ready custom Odoo modules focusing on workflow automation, inventory tracking, and specialized enterprise logistics.
-- **Focus:** Python backend logic, custom views, and seamless data management.
-- 🔗 [View Repository](https://github.com/BENALI-DZ)
-
----
-
-## 📊 My GitHub Performance
-<p align="center">
-  <img width="1545" height="898" alt="odoo emple 2026-10-06 211150" src="https://github.com/user-attachments/assets/5ad32587-e235-4a8d-becb-868dd22e476a" />
- <img width="1600" height="900" alt="empl2" src="https://github.com/user-attachments/assets/a15118b6-d2b1-42a8-bed8-08eb0edd38ac" />
-
-</p>
-
----
-
-## 🤝 Let's Connect
-- 💼 **LinkedIn:** [Mohammed El Fadhel Benali](https://www.linkedin.com/in/mohammed-el-fadhel-benali-ba57703b8/)
-- 📺 **YouTube:** [BENALI-DZ Channel](https://www.youtube.com/@BENALI-DZ)
-- 📧 **Email:** com.benali@gmail.com
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحميل البرامج</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f1;--card:#fff;--ink:#14302b;--muted:#566b66;--line:#cfdbd8;--a:#0f6b57;--b:#8a5a00;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1c19;--card:#172824;--ink:#e6f0ed;--muted:#9fb5af;--line:#2b423c;--a:#4cc3a5;--b:#e0ac4a;color-scheme:dark}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Tajawal,Tahoma,sans-serif}
+main{max-width:760px;margin:auto;padding:32px 18px}
+h1{font-size:2rem;margin:0}
+p{color:var(--muted)}
+section{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:8px;padding:20px;margin:22px 0}
+#budget{--c:var(--a)} #stock{--c:var(--b)}
+h2{margin:0}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 0;border-top:1px solid var(--line)}
+small{display:block;color:var(--muted)}
+a.btn{background:var(--c);color:var(--card);text-decoration:none;font-weight:800;padding:8px 20px;border-radius:6px}
+a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+footer a{color:var(--a)}
+</style>
+</head>
+<body>
+<main>
+<h1>تحميل البرامج</h1>
+<p>حمّل النسخة التجريبية لمدة 14 يوماً، ثم راسلنا للحصول على مفتاح التفعيل.</p>
+<div id="apps"></div>
+<footer><p>لطلب مفتاح التفعيل أو المساعدة في التثبيت: <a href="https://wa.me/213000000000">راسلنا على واتساب</a></p></footer>
+</main>
+<script>
+// عدّل هنا فقط: الأسماء والأحجام والروابط
+const BASE = "https://github.com/USERNAME/downloads/releases/latest/download/";
+const apps = [
+  {id:"budget", name:"برنامج تسيير الميزانية", desc:"للمؤسسات العمومية والبلديات", files:[
+    ["مثبّت البرنامج","Windows، ملف exe","BudgetSetup.exe"],
+    ["دليل المستخدم","ملف PDF","BudgetGuide.pdf"]]},
+  {id:"stock", name:"برنامج تسيير المخزون", desc:"للتجار والمحلات", files:[
+    ["مثبّت البرنامج","Windows، ملف exe","StockSetup.exe"],
+    ["دليل المستخدم","ملف PDF","StockGuide.pdf"]]}
+];
+document.getElementById("apps").innerHTML = apps.map(a => `
+<section id="${a.id}"><h2>${a.name}</h2><p>${a.desc}</p><ul>${a.files.map(([t,info,f]) => `
+<li><div>${t}<small>${info}</small></div><a class="btn" href="${BASE+f}" aria-label="تحميل ${t}، ${a.name}">تحميل</a></li>`).join("")}
+</ul></section>`).join("");
+</script>
+</body>
+</html>
