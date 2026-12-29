@@ -3,6 +3,8 @@
   1) لتعمل روابط التحميل: أنشئ Release في هذا المستودع وارفع فيه الملفات الأربعة بنفس هذه الأسماء:
      BudgetSetup.exe  |  BudgetGuide.pdf  |  StockSetup.exe  |  StockGuide.pdf
      عند نشر Release جديد يجب رفع الملفات الأربعة كلها من جديد.
+  2) روابط DocFinder تشير إلى Release ثابت (docfinder-v1.0.0) فيه DocFinderSetup.exe و DocFinderGuide.pdf.
+     عند نشر إصدار جديد من DocFinder حدّث رقم الإصدار في الرابطين أدناه.
 -->
 
 <div dir="rtl" align="center">
@@ -54,7 +56,38 @@
 
 <br>
 
-### كيف تبدأ؟
+### أدوات مجانية
+
+برنامج **مجاني بالكامل**، دون فترة تجريبية ودون تفعيل.
+
+<table dir="rtl">
+<tr>
+<td width="50%" valign="middle" align="center">
+
+<img src="assets/card-docfinder.png" width="420" alt="برنامج DocFinder — للبحث عن الملفات وداخل المستندات">
+
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/download/docfinder-v1.0.0/DocFinderSetup.exe"><img src="assets/btn-docfinder.png" width="52%" alt="تحميل برنامج DocFinder مجانًا"></a>
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/download/docfinder-v1.0.0/DocFinderGuide.pdf"><img src="assets/btn-guide.png" width="44%" alt="دليل مستخدم برنامج DocFinder"></a>
+
+</td>
+<td width="50%" valign="middle" align="right">
+
+<div align="right">
+
+✅ البحث عن أي ملف باسمه أو بجزء من اسمه<br>
+✅ البحث بتاريخ آخر تعديل أو تاريخ الإنشاء<br>
+✅ البحث داخل ملفات Word وExcel وPDF<br>
+✅ دعم البحث بالعربية مع تجاهل الهمزات والتشكيل<br>
+✅ ملفاتك تبقى على جهازك ولا تُرسل إلى أي جهة
+
+</div>
+</td>
+</tr>
+</table>
+
+<br>
+
+### كيف تبدأ مع برامج التسيير؟
 
 <table dir="rtl">
 <tr>
@@ -107,7 +140,10 @@
 **ما النظام المطلوب لتشغيل البرامج؟**<br>
 تعمل البرامج على حواسيب بنظام Windows.
 
-**كم تدوم الفترة التجريبية؟**<br>
+**هل برنامج DocFinder مجاني؟**<br>
+نعم، DocFinder مجاني بالكامل ولا يحتاج إلى تفعيل. يعمل على Windows 10 و11 بنظام 64 بت.
+
+**كم تدوم الفترة التجريبية لبرامج التسيير؟**<br>
 تدوم 14 يوماً، ويمكنك مراسلتنا في أي وقت لتفعيل البرنامج.
 
 **كيف أطلب التفعيل؟**<br>
