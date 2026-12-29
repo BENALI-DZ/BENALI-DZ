@@ -1,20 +1,125 @@
-  <div dir="rtl" style="max-width:700px;margin:auto;font-family:Tahoma,sans-serif;text-align:right;line-height:1.8">
-  <h2>تحميل البرامج</h2>
-  <p>حمّل النسخة التجريبية لمدة 14 يوماً، ثم راسلنا للحصول على مفتاح التفعيل.</p>
+<!--
+  ملاحظات للتعديل (لا تظهر للزوار):
+  1) لتعمل روابط التحميل: أنشئ Release في هذا المستودع وارفع فيه الملفات الأربعة بنفس هذه الأسماء:
+     BudgetSetup.exe  |  BudgetGuide.pdf  |  StockSetup.exe  |  StockGuide.pdf
+     عند نشر Release جديد يجب رفع الملفات الأربعة كلها من جديد.
+-->
 
-  <div style="border:1px solid #ccc;border-top:5px solid #0f6b57;border-radius:8px;padding:16px;margin:16px 0">
-    <h3>برنامج تسيير الميزانية</h3>
-    <p>للمؤسسات العمومية والبلديات</p>
-    <a href="https://github.com/USERNAME/downloads/releases/latest/download/BudgetSetup.exe" style="display:inline-block;background:#0f6b57;color:#fff;padding:8px 18px;border-radius:6px;text-decoration:none;margin:4px">تحميل البرنامج</a>
-    <a href="https://github.com/USERNAME/downloads/releases/latest/download/BudgetGuide.pdf" style="display:inline-block;background:#444;color:#fff;padding:8px 18px;border-radius:6px;text-decoration:none;margin:4px">دليل المستخدم</a>
-  </div>
+<div dir="rtl" align="center">
 
-  <div style="border:1px solid #ccc;border-top:5px solid #8a5a00;border-radius:8px;padding:16px;margin:16px 0">
-    <h3>برنامج تسيير المخزون</h3>
-    <p>للتجار والمحلات</p>
-    <a href="https://github.com/USERNAME/downloads/releases/latest/download/StockSetup.exe" style="display:inline-block;background:#8a5a00;color:#fff;padding:8px 18px;border-radius:6px;text-decoration:none;margin:4px">تحميل البرنامج</a>
-    <a href="https://github.com/USERNAME/downloads/releases/latest/download/StockGuide.pdf" style="display:inline-block;background:#444;color:#fff;padding:8px 18px;border-radius:6px;text-decoration:none;margin:4px">دليل المستخدم</a>
-  </div>
+<img src="assets/hero.png" width="100%" alt="BENALI DZ — برامج تسيير عربية لعملك اليومي. تجربة 14 يوماً على Windows">
 
-  <p>للتفعيل أو المساعدة في التثبيت: <a href="https://wa.me/213000000000">راسلنا على واتساب</a></p>
+<br>
+
+### اختر البرنامج المناسب لك
+
+حمّل النسخة التجريبية واستعملها لمدة **14 يوماً**، ثم راسلنا لتفعيل البرنامج.
+
+<table dir="rtl">
+<tr>
+<td width="50%" valign="top" align="center">
+
+<img src="assets/card-budget.png" width="420" alt="برنامج تسيير الميزانية — للمؤسسات العمومية والبلديات">
+
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/latest/download/BudgetSetup.exe"><img src="assets/btn-budget.png" width="52%" alt="تحميل برنامج تسيير الميزانية"></a>
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/latest/download/BudgetGuide.pdf"><img src="assets/btn-guide.png" width="44%" alt="دليل مستخدم برنامج تسيير الميزانية"></a>
+
+<div align="right">
+
+✅ تسجيل الالتزامات ومتابعتها<br>
+✅ متابعة أرصدة الفصول والفصول الفرعية<br>
+✅ وثيقة متابعة وضعية الالتزام<br>
+✅ طباعة التقارير والتصدير إلى Excel
+
 </div>
+</td>
+<td width="50%" valign="top" align="center">
+
+<img src="assets/card-stock.png" width="420" alt="برنامج تسيير المخزون — للتجار والمحلات">
+
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/latest/download/StockSetup.exe"><img src="assets/btn-stock.png" width="52%" alt="تحميل برنامج تسيير المخزون"></a>
+<a href="https://github.com/BENALI-DZ/BENALI-DZ/releases/latest/download/StockGuide.pdf"><img src="assets/btn-guide.png" width="44%" alt="دليل مستخدم برنامج تسيير المخزون"></a>
+
+<div align="right">
+
+✅ تسيير المنتجات والأصناف والجرد<br>
+✅ فواتير المبيعات والمشتريات<br>
+✅ متابعة الزبائن والموردين<br>
+✅ متابعة الصندوق وطباعة الفواتير
+
+</div>
+</td>
+</tr>
+</table>
+
+<br>
+
+### كيف تبدأ؟
+
+<table dir="rtl">
+<tr>
+<td width="33%" align="center" valign="top">
+
+<img src="assets/step-1.png" width="56" alt="الخطوة 1">
+
+**1. حمّل وثبّت**<br>
+حمّل البرنامج ثم ثبّته على جهازك
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="assets/step-2.png" width="56" alt="الخطوة 2">
+
+**2. جرّب**<br>
+اكتشف مزايا البرنامج لمدة 14 يوماً
+
+</td>
+<td width="33%" align="center" valign="top">
+
+<img src="assets/step-3.png" width="56" alt="الخطوة 3">
+
+**3. فعّل**<br>
+راسلنا للحصول على التفعيل
+
+</td>
+</tr>
+</table>
+
+<br>
+
+### التفعيل والمساعدة
+
+تحتاج إلى تفعيل البرنامج أو مساعدة في التثبيت؟ تواصل معنا مباشرة.
+
+<a href="https://wa.me/213663078195"><img src="assets/btn-whatsapp.png" width="230" alt="راسلنا على واتساب"></a>
+
+</div>
+
+<br>
+
+<div dir="rtl">
+
+<details>
+<summary><b>❓ أسئلة شائعة</b></summary>
+
+<br>
+
+**ما النظام المطلوب لتشغيل البرامج؟**<br>
+تعمل البرامج على حواسيب بنظام Windows.
+
+**كم تدوم الفترة التجريبية؟**<br>
+تدوم 14 يوماً، ويمكنك مراسلتنا في أي وقت لتفعيل البرنامج.
+
+**كيف أطلب التفعيل؟**<br>
+أرسل لنا على واتساب اسم البرنامج، وأرفق معرّف الجهاز إذا ظهر لك في نافذة التفعيل.
+
+**أين أجد شرح استعمال البرنامج؟**<br>
+اضغط على زر «دليل المستخدم» الموجود تحت البرنامج الذي اخترته.
+
+</details>
+
+</div>
+
+---
+
+<div align="center"><sub>© 2026 BENALI DZ</sub></div>
