@@ -126,6 +126,11 @@
 
 <a href="https://wa.me/213663078195"><img src="assets/btn-whatsapp.png" width="230" alt="راسلنا على واتساب"></a>
 
+<br><br>
+
+الهاتف: <a href="tel:+213663078195"><b dir="ltr">00213 663078195</b></a><br>
+البريد: <a href="mailto:net.benali@gmail.com"><b dir="ltr">net.benali@gmail.com</b></a>
+
 </div>
 
 <br>
